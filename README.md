@@ -12,7 +12,7 @@
 
 </div>
 
-<p align="center">Open to <strong>SWE backend and infrastructure</strong> intern or new-grad roles.</p>
+<p align="center">Incoming Associate Software Engineer @ Chubb.</p>
 
 ---
 # Some projects

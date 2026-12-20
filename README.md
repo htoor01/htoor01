@@ -12,8 +12,6 @@
 
 </div>
 
-<p align="center">Incoming Associate Software Engineer @ Chubb.</p>
-
 ---
 # Some projects
 | Name | Description | Tech Stack |
